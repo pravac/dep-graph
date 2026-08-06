@@ -1,0 +1,645 @@
+{
+  "d13e30171369095c": {
+    "satisfied_by": [
+      "GOOGLESUPER_BATCH_ADD_MEDIA_ITEMS"
+    ],
+    "user_provided": false
+  },
+  "51429c66c9a43785": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "bb90bf5545291878": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "64b0306333295701": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "ee5b0b05724dac3f": {
+    "satisfied_by": [
+      "GOOGLESUPER_FETCH_EMAILS",
+      "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID",
+      "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID",
+      "GOOGLESUPER_GET_DRAFT",
+      "GOOGLESUPER_LIST_DRAFTS"
+    ],
+    "user_provided": false
+  },
+  "7398650633dc292f": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "ec54e2bf5cf370d6": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "91bc1b958fd104db": {
+    "satisfied_by": [
+      "GITHUB_LIST_COMMENTS_FOR_A_PULL_REQUEST_REVIEW",
+      "GITHUB_LIST_REVIEW_COMMENTS_ON_A_PULL_REQUEST",
+      "GITHUB_LIST_REVIEW_COMMENTS_IN_A_REPOSITORY"
+    ],
+    "user_provided": false
+  },
+  "2742a5f310820371": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "2bfc22c6b7b2ffb0": {
+    "satisfied_by": [
+      "GOOGLESUPER_CREATE_TAB",
+      "GOOGLESUPER_GET_DOCUMENT_BY_ID",
+      "GOOGLESUPER_DELETE_TAB"
+    ],
+    "user_provided": false
+  },
+  "be181201543c22e7": {
+    "satisfied_by": [
+      "GOOGLESUPER_PRESENTATIONS_PAGES_GET"
+    ],
+    "user_provided": false
+  },
+  "f936a711d37f81d7": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "fb59645d6aa575c0": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "e6505363543a9da0": {
+    "satisfied_by": [
+      "GOOGLESUPER_GET_PROFILE",
+      "GOOGLESUPER_LIST_HISTORY"
+    ],
+    "user_provided": false
+  },
+  "73fff8f0ee5f64b9": {
+    "satisfied_by": [
+      "GOOGLESUPER_PRESENTATIONS_COPY_FROM_TEMPLATE"
+    ],
+    "user_provided": false
+  },
+  "4fc102a5623d64b4": {
+    "satisfied_by": [],
+    "user_provided": false
+  },
+  "af5d7a542cd5223f": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "59f7edeb71b5aed4": {
+    "satisfied_by": [
+      "GOOGLESUPER_CREATE_GOOGLE_SHEET1"
+    ],
+    "user_provided": false
+  },
+  "0da3378110958d45": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "cf6de8d0a9d4ad90": {
+    "satisfied_by": [
+      "GITHUB_GET_AN_ISSUE"
+    ],
+    "user_provided": false
+  },
+  "e3036e47b125c4d2": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "a54d9128d0715892": {
+    "satisfied_by": [
+      "GITHUB_CHECK_IF_GIST_IS_STARRED"
+    ],
+    "user_provided": false
+  },
+  "979e2a24203f8e91": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "8824d088b75d6b38": {
+    "satisfied_by": [
+      "GITHUB_CREATE_A_REPLY_FOR_A_REVIEW_COMMENT",
+      "GITHUB_CREATE_A_REVIEW_COMMENT_FOR_A_PULL_REQUEST",
+      "GITHUB_LIST_COMMENTS_FOR_A_PULL_REQUEST_REVIEW",
+      "GITHUB_LIST_REVIEW_COMMENTS_IN_A_REPOSITORY",
+      "GITHUB_LIST_REVIEW_COMMENTS_ON_A_PULL_REQUEST",
+      "GITHUB_UPDATE_PULL_REQUEST_REVIEW_COMMENT",
+      "GITHUB_CREATE_A_REVIEW_FOR_A_PULL_REQUEST",
+      "GITHUB_DELETE_PENDING_REVIEW"
+    ],
+    "user_provided": false
+  },
+  "a0505eac588b51cc": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "aaae2f8f6e55cdc3": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "023978f0b46770c1": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "195ccb204c0ad1b6": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "c637c825e22f0092": {
+    "satisfied_by": [
+      "GITHUB_ADD_ITEM_TO_USER_PROJECT",
+      "GITHUB_CREATE_DRAFT_ITEM_FOR_USER_PROJECT",
+      "GITHUB_GET_ORGANIZATION_PROJECT_ITEM",
+      "GITHUB_GET_USER_PROJECT_ITEM",
+      "GITHUB_LIST_ORG_PROJECT_VIEW_ITEMS",
+      "GITHUB_LIST_PROJECT_ITEMS_FOR_USER",
+      "GITHUB_LIST_PROJECT_VIEW_ITEMS_FOR_USER"
+    ],
+    "user_provided": false
+  },
+  "380515ac94b83a43": {
+    "satisfied_by": [
+      "GITHUB_GET_DISCUSSION_COMMENT"
+    ],
+    "user_provided": false
+  },
+  "f9a65e1e29cc354b": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "4280823314d127e8": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "4adc056cdae082a5": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "88d1e2b62b210ff0": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "51626af2dd5956e2": {
+    "satisfied_by": [
+      "GITHUB_LIST_CODE_SCANNING_ANALYSES_FOR_A_REPOSITORY"
+    ],
+    "user_provided": false
+  },
+  "eb2b98ded5781708": {
+    "satisfied_by": [
+      "GITHUB_GET_A_PACKAGE_VERSION_FOR_AN_ORGANIZATION",
+      "GITHUB_GET_A_PACKAGE_VERSION_FOR_A_USER",
+      "GITHUB_GET_A_PACKAGE_VERSION_FOR_THE_AUTHENTICATED_USER",
+      "GITHUB_LIST_ORG_PACKAGE_VERSIONS",
+      "GITHUB_LIST_OWNED_PACKAGE_VERSIONS",
+      "GITHUB_LIST_PACKAGE_VERSIONS_FOR_A_PACKAGE_OWNED_BY_A_USER"
+    ],
+    "user_provided": false
+  },
+  "d9f440750f24c7b5": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "6787578e46543a9c": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "7a229fd24a7a2dd6": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "357ebee71ca719b2": {
+    "satisfied_by": [
+      "GITHUB_GET_A_WORKFLOW_RUN_ATTEMPT"
+    ],
+    "user_provided": false
+  },
+  "2d90e639998c149c": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "910089a7d07b66e2": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "c4c0694c8320ff84": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "8c360e8b4f0effeb": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "88ebdbcdb6ba9f8b": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "1b64bc6b19b620c2": {
+    "satisfied_by": [
+      "GITHUB_COMMIT_MULTIPLE_FILES",
+      "GITHUB_GET_A_REPOSITORY_RULE_SUITE",
+      "GITHUB_GET_CHECK_SUITE",
+      "GITHUB_LIST_CHECK_SUITES_FOR_A_GIT_REFERENCE",
+      "GITHUB_LIST_REPOSITORY_RULE_SUITES",
+      "GITHUB_CREATE_A_CHECK_RUN",
+      "GITHUB_CREATE_A_CHECK_SUITE"
+    ],
+    "user_provided": false
+  },
+  "866bb1487004b225": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "994527c7a4461b08": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "e18feaedc53cd44f": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "2d74b7d85b07df5f": {
+    "satisfied_by": [
+      "GITHUB_GET_DETAILS_ABOUT_A_CODESPACE_EXPORT"
+    ],
+    "user_provided": false
+  },
+  "65a61269bc42c140": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "56b762a135c377e0": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "7bc017e69e72a211": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "ee4fd03d657c9f5e": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "3b9621745f885e44": {
+    "satisfied_by": [
+      "GITHUB_REVIEW_ACCESS_WITH_PERSONAL_TOKEN"
+    ],
+    "user_provided": false
+  },
+  "500c6db4166613ad": {
+    "satisfied_by": [
+      "GITHUB_REREQUEST_A_CHECK_RUN"
+    ],
+    "user_provided": false
+  },
+  "9645ba8e2b8e3738": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "6399f96362a4663a": {
+    "satisfied_by": [
+      "GITHUB_REVIEW_ACCESS_WITH_PERSONAL_TOKEN"
+    ],
+    "user_provided": false
+  },
+  "11c92d2b53c0c566": {
+    "satisfied_by": [
+      "GITHUB_UNLOCK_ORGANIZATION_REPOSITORY"
+    ],
+    "user_provided": false
+  },
+  "f75bdf73ce2c82cc": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "a517446907704d3a": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "ec4bbeae17a511c5": {
+    "satisfied_by": [],
+    "user_provided": false
+  },
+  "b69b61289ab60943": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "037210609c29e3f4": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "f120b57451d0ba0f": {
+    "satisfied_by": [
+      "GOOGLESUPER_BATCH_ADD_MEDIA_ITEMS"
+    ],
+    "user_provided": false
+  },
+  "629d88a968c68bc9": {
+    "satisfied_by": [
+      "GOOGLESUPER_FETCH_EMAILS",
+      "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID",
+      "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID",
+      "GOOGLESUPER_GET_DRAFT",
+      "GOOGLESUPER_LIST_DRAFTS"
+    ],
+    "user_provided": false
+  },
+  "49db0ae2ac1ad036": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "cab30f30c4c2ba25": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "4b32edf8f2cb2dd2": {
+    "satisfied_by": [
+      "GOOGLESUPER_CREATE_TAB",
+      "GOOGLESUPER_GET_DOCUMENT_BY_ID"
+    ],
+    "user_provided": false
+  },
+  "458fcf0458b9956d": {
+    "satisfied_by": [
+      "GOOGLESUPER_GET_PROFILE",
+      "GOOGLESUPER_LIST_HISTORY"
+    ],
+    "user_provided": false
+  },
+  "1bf4fa0d75af6888": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "7dbb18f2569b5281": {
+    "satisfied_by": [
+      "GOOGLESUPER_LIST_DATA_STREAMS"
+    ],
+    "user_provided": false
+  },
+  "6a6a1d4060fb3d9b": {
+    "satisfied_by": [
+      "GOOGLESUPER_PRESENTATIONS_PAGES_GET"
+    ],
+    "user_provided": false
+  },
+  "08ad7fdb16a36a53": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "8d4c1da2708dacf9": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "efeef165228a5c80": {
+    "satisfied_by": [],
+    "user_provided": false
+  },
+  "9eedaad0236529f8": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "a3debe0c19b71669": {
+    "satisfied_by": [
+      "GOOGLESUPER_CREATE_GOOGLE_SHEET1"
+    ],
+    "user_provided": false
+  },
+  "e64dbd53744964ef": {
+    "satisfied_by": [
+      "GOOGLESUPER_PRESENTATIONS_COPY_FROM_TEMPLATE"
+    ],
+    "user_provided": false
+  },
+  "4447930aaa2bdb06": {
+    "satisfied_by": [
+      "GITHUB_GET_AN_ISSUE"
+    ],
+    "user_provided": false
+  },
+  "f2954b94dd7d71b8": {
+    "satisfied_by": [
+      "GITHUB_CREATE_A_SCOPED_ACCESS_TOKEN"
+    ],
+    "user_provided": false
+  },
+  "b2730a00cfc3191a": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "0ed73d024f5f7616": {
+    "satisfied_by": [
+      "GITHUB_CHECK_IF_GIST_IS_STARRED"
+    ],
+    "user_provided": false
+  },
+  "b041f6fcd0a19a01": {
+    "satisfied_by": [
+      "GITHUB_ADD_ITEM_TO_USER_PROJECT",
+      "GITHUB_CREATE_DRAFT_ITEM_FOR_USER_PROJECT",
+      "GITHUB_GET_ORGANIZATION_PROJECT_ITEM",
+      "GITHUB_GET_USER_PROJECT_ITEM",
+      "GITHUB_LIST_ORG_PROJECT_VIEW_ITEMS",
+      "GITHUB_LIST_PROJECT_ITEMS_FOR_USER",
+      "GITHUB_LIST_PROJECT_VIEW_ITEMS_FOR_USER"
+    ],
+    "user_provided": false
+  },
+  "dd165283b1a75923": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "fc66fb884d8d0a3d": {
+    "satisfied_by": [
+      "GITHUB_CREATE_A_REPLY_FOR_A_REVIEW_COMMENT",
+      "GITHUB_CREATE_A_REVIEW_COMMENT_FOR_A_PULL_REQUEST",
+      "GITHUB_LIST_COMMENTS_FOR_A_PULL_REQUEST_REVIEW",
+      "GITHUB_LIST_REVIEW_COMMENTS_IN_A_REPOSITORY",
+      "GITHUB_LIST_REVIEW_COMMENTS_ON_A_PULL_REQUEST",
+      "GITHUB_UPDATE_PULL_REQUEST_REVIEW_COMMENT",
+      "GITHUB_CREATE_A_REVIEW_FOR_A_PULL_REQUEST",
+      "GITHUB_DELETE_PENDING_REVIEW",
+      "GITHUB_DISMISS_A_REVIEW_FOR_A_PULL_REQUEST"
+    ],
+    "user_provided": false
+  },
+  "41b948491af3115b": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "bf1321947775b552": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "8b546766b4534fe5": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "b6cb7d0abe1055dc": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "71aedae8fd68d09b": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "091bc2ec15ccb928": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "98249dafa4b1a92b": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "9d0ff664be3875b7": {
+    "satisfied_by": [
+      "GITHUB_GET_A_THREAD_SUBSCRIPTION_FOR_THE_AUTHENTICATED_USER",
+      "GITHUB_SET_A_THREAD_SUBSCRIPTION"
+    ],
+    "user_provided": false
+  },
+  "f4776a12d78010f1": {
+    "satisfied_by": [
+      "GITHUB_LIST_CODE_SCANNING_ANALYSES_FOR_A_REPOSITORY"
+    ],
+    "user_provided": false
+  },
+  "69e31943b3e2aab3": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "53d0d8ca451fee0c": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "80e0c9b540bd6c32": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "bd3d7c0806036543": {
+    "satisfied_by": [
+      "GITHUB_GET_A_PACKAGE_VERSION_FOR_AN_ORGANIZATION",
+      "GITHUB_GET_A_PACKAGE_VERSION_FOR_A_USER",
+      "GITHUB_GET_A_PACKAGE_VERSION_FOR_THE_AUTHENTICATED_USER",
+      "GITHUB_LIST_ORG_PACKAGE_VERSIONS",
+      "GITHUB_LIST_OWNED_PACKAGE_VERSIONS",
+      "GITHUB_LIST_PACKAGE_VERSIONS_FOR_A_PACKAGE_OWNED_BY_A_USER"
+    ],
+    "user_provided": false
+  },
+  "a67cc873edb507a5": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "fbfc3ffc89bb6fbe": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "908b8708a8b1be1a": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "c437a88800cd0179": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "3de2fc64242b37de": {
+    "satisfied_by": [
+      "GITHUB_COMMIT_MULTIPLE_FILES"
+    ],
+    "user_provided": false
+  },
+  "379014ae1bdf0348": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "4757224d400f848d": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "e7b5c3e96a5a2f60": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "dabd4d79c17b5235": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "7d5ccea1b8d9e2e1": {
+    "satisfied_by": [
+      "GITHUB_COMMIT_MULTIPLE_FILES",
+      "GITHUB_GET_A_REPOSITORY_RULE_SUITE",
+      "GITHUB_GET_CHECK_SUITE",
+      "GITHUB_LIST_CHECK_SUITES_FOR_A_GIT_REFERENCE",
+      "GITHUB_LIST_REPOSITORY_RULE_SUITES",
+      "GITHUB_CREATE_A_CHECK_RUN",
+      "GITHUB_CREATE_A_CHECK_SUITE"
+    ],
+    "user_provided": false
+  },
+  "e4afbad2f27c2b0b": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "91f3b8676ce21633": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "cf43c5a62a9da2c1": {
+    "satisfied_by": [
+      "GITHUB_DELETE_PROJECT"
+    ],
+    "user_provided": false
+  },
+  "145bbd4e7d61a36e": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "1f41095e28631e19": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "4446a361c1cb08be": {
+    "satisfied_by": [
+      "GITHUB_REVIEW_ACCESS_WITH_PERSONAL_TOKEN"
+    ],
+    "user_provided": false
+  },
+  "419469664c157595": {
+    "satisfied_by": [
+      "GITHUB_UNLOCK_ORGANIZATION_REPOSITORY"
+    ],
+    "user_provided": false
+  },
+  "94f8f1a6f97a0036": {
+    "satisfied_by": [
+      "GITHUB_REVIEW_ACCESS_WITH_PERSONAL_TOKEN"
+    ],
+    "user_provided": false
+  },
+  "6057e905992c45f3": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "2592327ddd863f79": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "98484fb180e11040": {
+    "satisfied_by": [],
+    "user_provided": true
+  },
+  "59dc517e399a90a1": {
+    "satisfied_by": [
+      "GITHUB_REREQUEST_A_CHECK_RUN"
+    ],
+    "user_provided": false
+  },
+  "85ced8c223d2bc36": {
+    "satisfied_by": [],
+    "user_provided": true
+  }
+}

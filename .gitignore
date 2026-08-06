@@ -1,0 +1,6 @@
+# secrets — never commit API keys
+.env
+
+node_modules/
+
+.DS_Store

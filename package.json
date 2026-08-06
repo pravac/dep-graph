@@ -1,0 +1,17 @@
+{
+  "name": "composio-tool-dep-graph",
+  "description": "Dependency graph over 1,300 Composio tools: heuristic matching + cached LLM refinement",
+  "scripts": {
+    "fetch": "bun src/fetch.ts",
+    "build": "bun src/build-graph.ts",
+    "render": "bun src/render.ts",
+    "all": "bun src/build-graph.ts && bun src/render.ts"
+  },
+  "dependencies": {
+    "@composio/core": "^0.14.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.10",
+    "@types/bun": "^1.3.11"
+  }
+}
